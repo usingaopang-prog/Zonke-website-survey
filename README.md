@@ -19,11 +19,11 @@ I recorded the mistakes and areas of concern identified during the review and co
 ## 2. Summary of Issues
 
 | Page | Current Problem | Suggested Improvement | Screenshot |
-|---|---|---|---|
-| **Home** | Changing the language type does not change the language of the text. | Update the language text so that it obeys the command when one switches languages. | *(insert screenshot)* |
-| **Find Jobs** | The search engine remains as **"jobs not found"**. | Fix the search engine so that it returns relevant results instead of a "not found" message. | *(insert screenshot)* |
-| **Find Talent** | The search engine remains as **"talent not found"**. | Fix the search engine so that it returns relevant results instead of a "not found" message. | *(insert screenshot)* |
-| **Terms of Service** | The button, when clicked, displays the page code instead of the page content. | Fix the code that takes the user from the footer link to the required information without displaying the underlying code. | *(insert screenshot)* |
+|---|---|---|
+| **Home** | Changing the language type does not change the language of the text. | Update the language text so that it obeys the command when one switches languages. | 
+| **Find Jobs** | The search engine remains as **"jobs not found"**. | Fix the search engine so that it returns relevant results instead of a "not found" message. | 
+| **Find Talent** | The search engine remains as **"talent not found"**. | Fix the search engine so that it returns relevant results instead of a "not found" message. | 
+| **Terms of Service** | The button, when clicked, displays the page code instead of the page content. | Fix the code that takes the user from the footer link to the required information without displaying the underlying code. |
 
 ---
 

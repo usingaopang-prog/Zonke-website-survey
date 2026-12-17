@@ -18,12 +18,13 @@ I recorded the mistakes and areas of concern identified during the review and co
 
 ## 2. Summary of Issues
 
-| Page | Current Problem | Suggested Improvement |
-|---|---|---|
-| **Home** | Changing the language type does not change the language of the text. | Update the language text so that it obeys the command when one switches languages. | 
-| **Find Jobs** | The search engine remains as **"jobs not found"**. | Fix the search engine so that it returns relevant results instead of a "not found" message. | 
-| **Find Talent** | The search engine remains as **"talent not found"**. | Fix the search engine so that it returns relevant results instead of a "not found" message. | 
-| **Terms of Service** | The button, when clicked, displays the page code instead of the page content. | Fix the code that takes the user from the footer link to the required information without displaying the underlying code. |
+| Page | Current Problem | Suggested Improvement | Screenshot |
+|---|---|---|---|
+| **Home** | Changing the language type does not change the language of the text. | Update the language text so that it obeys the command when one switches languages. | <img width="293" height="174" alt="pic 1" src="https://github.com/user-attachments/assets/fad9d300-909f-47fe-81be-f3a6bd568c6b" /> |
+| **Find Jobs** | The search engine remains as **"jobs not found"**. | Fix the search engine so that it returns relevant results instead of a "not found" message. | <img width="293" height="179" alt="pic 2" src="https://github.com/user-attachments/assets/2b17442f-9f78-4a65-8458-0e93a34bd1f3" /> |
+| **Find Talent** | The search engine remains as **"talent not found"**. | Fix the search engine so that it returns relevant results instead of a "not found" message. | <img width="293" height="179" alt="pic 3" src="https://github.com/user-attachments/assets/6796e6b4-75ee-4b1b-ae79-4635f67a7c74" /> |
+| **Terms of Service** | The button, when clicked, displays the page code instead of the page content. | Fix the code that takes the user from the footer link to the required information without displaying the underlying code. | <img width="293" height="174" alt="pic 4" src="https://github.com/user-attachments/assets/2e8c6584-7fb9-460b-a556-effdfea5de62" /> |
+
 
 ---
 
